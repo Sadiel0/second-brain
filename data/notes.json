@@ -1,0 +1,27 @@
+[
+  {
+    "id": "3bdb38c8-e666-4ec0-8edb-b86a530acfb2",
+    "title": "Jester training",
+    "content": "Train jester",
+    "type": "Notes",
+    "tags": [],
+    "status": null,
+    "createdDate": "2026-03-04T01:42:45.835Z",
+    "dueDate": null,
+    "lastModified": "2026-03-04T01:42:45.835Z"
+  },
+  {
+    "id": "603f51c0-e59c-44d5-bcb5-137a33ff15d3",
+    "title": "Cloud role path",
+    "content": "dedicate 90 days to obtaining cloud skills",
+    "type": "Notes",
+    "tags": [
+      "AI",
+      "Money"
+    ],
+    "status": null,
+    "createdDate": "2026-03-04T01:42:08.766Z",
+    "dueDate": null,
+    "lastModified": "2026-03-04T01:42:08.766Z"
+  }
+]
